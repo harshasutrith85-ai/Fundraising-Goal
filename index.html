@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOGZ Coin – Fundraising</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0a0a0a;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+    }
+
+    header {
+      background: #111;
+      padding: 20px 0;
+      font-size: 26px;
+      color: #FFD700;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 650px;
+      margin: 50px auto;
+      background: #121212;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.05);
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #FFD700;
+    }
+
+    p {
+      line-height: 1.6;
+      color: #ccc;
+      font-size: 15px;
+    }
+
+    .goal {
+      font-size: 18px;
+      color: #00ff88;
+      margin: 20px 0;
+    }
+
+    .progress-bar {
+      background: #333;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 20px;
+      margin-bottom: 15px;
+    }
+
+    .progress {
+      height: 20px;
+      background: linear-gradient(90deg, #00ff88, #00bfff);
+      width: 40%;
+      transition: width 1s ease;
+    }
+
+    .wallet-section {
+      margin-top: 30px;
+      text-align: left;
+    }
+
+    .wallet-box {
+      background: #1e1e1e;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+      word-break: break-all;
+      text-align: center;
+    }
+
+    .wallet-title {
+      font-size: 18px;
+      font-weight: bold;
+      color: #FFD700;
+    }
+
+    button {
+      background: #FFD700;
+      border: none;
+      color: #000;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #ffbf00;
+    }
+
+    .qr {
+      margin-top: 15px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: #777;
+    }
+
+    @media(max-width:600px){
+      .container { margin: 30px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>🚀 DOGZ Coin Fundraising</header>
+
+  <div class="container">
+    <h1>Support the Future of DOGZ Coin 🐶💎</h1>
+    <p>
+      DOGZ Coin is a 100% fair-launch meme coin powered by its community.  
+      Every contribution helps us build the ecosystem — marketing, listings, and global reach.  
+      <br><br><b>Goal: $5,000 USD</b>
+    </p>
+
+    <div class="goal">🎯 Let’s reach our target together!</div>
+
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+    <p><b>40% Funded</b> — Keep pushing to the moon! 🌕</p>
+
+    <div class="wallet-section">
+      <!-- BNB Wallet -->
+      <div class="wallet-box">
+        <div class="wallet-title">💰 BNB (BEP-20) Wallet</div>
+        <p id="bnbWallet">0x1234567890abcdef1234567890abcdef12345678</p>
+        <button onclick="copyWallet('bnbWallet')">📋 Copy BNB Wallet</button>
+        <div class="qr">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?data=0x1234567890abcdef1234567890abcdef12345678&size=150x150" alt="BNB QR Code">
+        </div>
+      </div>
+
+      <!-- Ethereum Wallet -->
+      <div class="wallet-box">
+        <div class="wallet-title">💎 Ethereum (ERC-20) Wallet</div>
+        <p id="ethWallet">0xabcdef1234567890abcdef1234567890abcdef12</p>
+        <button onclick="copyWallet('ethWallet')">📋 Copy ETH Wallet</button>
+        <div class="qr">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?data=0xabcdef1234567890abcdef1234567890abcdef12&size=150x150" alt="ETH QR Code">
+        </div>
+      </div>
+
+      <!-- Solana Wallet -->
+      <div class="wallet-box">
+        <div class="wallet-title">🔥 Solana (SOL) Wallet</div>
+        <p id="solWallet">4b8dXasj9LxUcvQk5hW9yTfG7EawNYp7oH2Z9Zq8bFxZ</p>
+        <button onclick="copyWallet('solWallet')">📋 Copy SOL Wallet</button>
+        <div class="qr">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?data=4b8dXasj9LxUcvQk5hW9yTfG7EawNYp7oH2Z9Zq8bFxZ&size=150x150" alt="SOL QR Code">
+        </div>
+      </div>
+    </div>
+
+    <p>Send crypto directly from <b>Trust Wallet</b>, <b>MetaMask</b>, <b>Binance</b>, or <b>Phantom</b>.  
+       Every dollar supports the DOGZ Coin community 💪</p>
+  </div>
+
+  <footer>© 2025 DOGZ Coin | Fair Launch | 100% Community Funded | Built on GitHub Pages</footer>
+
+  <script>
+    function copyWallet(id) {
+      const wallet = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(wallet);
+      alert("Wallet address copied to clipboard!");
+    }
+  </script>
+</body>
+</html>
